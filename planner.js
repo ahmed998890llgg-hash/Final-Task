@@ -1,0 +1,13 @@
+// Local trip sketch generator. All costs are illustrative, not live quotes.
+(() => {
+ const form=document.getElementById("tripForm"),result=document.getElementById("tripResult");if(!form)return;
+ form.addEventListener("submit",e=>{e.preventDefault();const place=document.getElementById("tripDestination").value,days=Number(document.getElementById("tripDays").value),people=Number(document.getElementById("tripPeople").value),budget=Number(document.getElementById("tripBudget").value),style=document.querySelector('input[name="tripStyle"]:checked').value;
+ if(!place||days<1||days>60||people<1||people>20||budget<100){window.showToast("Please check your trip details.","error");return}
+ const d=DESTINATIONS.find(x=>x.name===place),estimate=d.budget*days*people,perDay=Math.round(budget/(days*people));
+ const activities=style==="Adventure"?["Explore a scenic route","Try a local outdoor activity","Leave time for a spontaneous discovery"]:style==="Relaxation"?["Start with a slow morning","Enjoy a peaceful local spot","Keep an afternoon free"]:style==="Luxury"?["Choose one special experience","Explore a refined local dining spot","Enjoy a relaxed scenic evening"]:["Visit a landmark or museum","Explore a historic neighborhood","Taste a local specialty"];
+ const itinerary=Array.from({length:Math.min(days,5)},(_,i)=>`<li><b>Day ${i+1}:</b> ${activities[i%activities.length]}</li>`).join("");
+ result.hidden=false;result.innerHTML=`<h3>Your ${place} trip sketch</h3><p>${days} days · ${people} traveler(s) · ${style} journey</p><p>Illustrative destination estimate: <b>$${estimate.toLocaleString()}</b>. Your entered budget works out to about <b>$${perDay}</b> per person/day.</p><ol>${itinerary}</ol><p><small>This is an educational planning estimate only. Actual costs vary by date, transport and personal choices.</small></p><button class="button button-outline" id="saveTrip">Save this trip</button> <button class="button button-outline" id="printTrip">Print</button>`;
+ const trip={place,days,people,budget,style,created:new Date().toISOString()};document.getElementById("saveTrip").addEventListener("click",()=>{const trips=Store.get("taw-trips",[]);trips.push(trip);Store.set("taw-trips",trips);showToast("Trip sketch saved on this device.")});document.getElementById("printTrip").addEventListener("click",()=>window.print());
+ result.scrollIntoView({behavior:"smooth",block:"nearest"});
+ });
+})();

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover extraordinary destinations, plan meaningful journeys, and explore the beauty of our world.">
+  <meta name="theme-color" content="#f7faf9">
+  <title>Travel Around The World — Discover Beyond</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Travel Around The World home">
+      <span class="brand-mark">T<span>W</span></span>
+      <span class="brand-name">TRAVEL AROUND<br><b>THE WORLD</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home" data-i18n="navHome">Home</a>
+      <a class="nav-link" href="#destinations" data-i18n="navDestinations">Destinations</a>
+      <a class="nav-link" href="#experiences" data-i18n="navExperiences">Experiences</a>
+      <a class="nav-link" href="#explorer" data-i18n="navExplorer">Explorer</a>
+      <a class="nav-link" href="#planner" data-i18n="navPlanner">Trip Planner</a>
+      <a class="nav-link" href="#digital-travel">Travel Smart</a>
+      <a class="nav-link" href="#about" data-i18n="navAbout">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+      <button class="language-toggle" id="languageToggle" aria-label="Change language">AR</button>
+      <a class="header-cta" href="#planner" data-i18n="planTrip">Plan a trip <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#explorer">World Explorer</a><a href="#planner">Trip Planner</a><a href="#digital-travel">Travel Smart</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow light"><span></span> YOUR JOURNEY BEGINS HERE</div>
+        <h1>Discover the<br><em>extraordinary.</em></h1>
+        <p class="hero-copy">The world is full of beautiful places, unforgettable stories, and moments waiting to become yours.</p>
+        <div class="hero-buttons">
+          <a class="button button-light" href="#destinations">Explore destinations <span>↗</span></a>
+          <button class="text-button light-text" id="welcomeButton">A little welcome <span>✳</span></button>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span><div class="scroll-line"></div><span class="hero-coordinate">25° 12' N&nbsp; · &nbsp;55° 16' E</span>
+      </div>
+      <div class="hero-side-note">CURATED JOURNEYS · 2026</div>
+      <div class="hero-stamp"><span>EXPLORE</span><b>THE<br>WORLD</b><span>AT YOUR PACE</span></div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="intro-label reveal"><span class="section-index">01 /</span> A WORLD OF POSSIBILITIES</div>
+      <div class="intro-main reveal">
+        <h2>Not just places.<br><em>New perspectives.</em></h2>
+        <div class="intro-text"><p>Travel has a way of changing the way we see everything. Find your next somewhere — from quiet coastlines to cities that never sleep.</p><a class="under-link" href="#about">Our point of view <span>↗</span></a></div>
+      </div>
+      <div class="stats-row reveal">
+        <div><strong data-count="6">0</strong><span>CURATED DESTINATIONS</span></div>
+        <div><strong data-count="4">0</strong><span>WAYS TO EXPERIENCE</span></div>
+        <div><strong data-count="1">0</strong><span>WORLD TO DISCOVER</span></div>
+      </div>
+    </section>
+
+    <section class="destinations section-pad" id="destinations">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span></span> FIND YOUR SOMEWHERE</div><h2>Places that stay<br><em>with you.</em></h2></div>
+        <p>From iconic cityscapes to untouched horizons, discover destinations worth taking the long way for.</p>
+      </div>
+      <div class="destination-tools reveal">
+        <label class="search-box"><span>⌕</span><input id="destinationSearch" type="search" placeholder="Search a place or country..." aria-label="Search destinations"><kbd>⌘ K</kbd></label>
+        <div class="filter-list" id="destinationFilters">
+          <button class="filter-chip selected" data-filter="all">All places</button>
+          <button class="filter-chip" data-filter="city">City life</button>
+          <button class="filter-chip" data-filter="nature">Nature</button>
+          <button class="filter-chip" data-filter="beach">Coast & island</button>
+        </div>
+      </div>
+      <div class="destination-grid" id="destinationGrid"></div>
+      <div class="center-action"><button class="button button-outline" id="showMoreButton">Show all destinations <span>↓</span></button></div>
+    </section>
+
+    <section class="manifesto section-pad" id="experiences">
+      <div class="manifesto-image"></div>
+      <div class="manifesto-content reveal">
+        <div class="eyebrow light"><span></span> TRAVEL YOUR WAY</div>
+        <h2>Go where<br>you <em>feel alive.</em></h2>
+        <p>Every journey has its own rhythm. Choose the feeling you want to follow, and let the world surprise you.</p>
+        <div class="experience-list">
+          <button class="experience-item" data-experience="Coastal escapes"><span>01</span><b>Coastal escapes</b><i>↗</i></button>
+          <button class="experience-item" data-experience="Wild adventures"><span>02</span><b>Wild adventures</b><i>↗</i></button>
+          <button class="experience-item" data-experience="Culture & heritage"><span>03</span><b>Culture & heritage</b><i>↗</i></button>
+          <button class="experience-item" data-experience="Slow luxury"><span>04</span><b>Slow luxury</b><i>↗</i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="explorer section-pad" id="explorer">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span></span> THE WORLD, AT A GLANCE</div><h2>One planet.<br><em>Endless stories.</em></h2></div>
+        <p>Pick a point on our little world and discover somewhere new. Your next story could begin anywhere.</p>
+      </div>
+      <div class="globe-panel reveal">
+        <div class="globe-copy"><span class="tiny-label">INTERACTIVE WORLD EXPLORER</span><h3>Where to<br>next?</h3><p>Drag to rotate. Select a glowing destination to reveal a little inspiration.</p><div class="globe-selected" id="globeSelected"><span>SELECT A DESTINATION</span><b>Earth is full of possibility.</b></div></div>
+        <div class="globe-stage">
+          <div class="globe-orbit orbit-one"></div><div class="globe-orbit orbit-two"></div>
+          <div class="globe" id="globe" role="img" aria-label="Stylized interactive globe">
+            <div class="globe-texture"></div>
+            <button class="globe-pin pin-paris" data-destination="paris" aria-label="Paris"></button>
+            <button class="globe-pin pin-istanbul" data-destination="istanbul" aria-label="Istanbul"></button>
+            <button class="globe-pin pin-maldives" data-destination="maldives" aria-label="Maldives"></button>
+            <button class="globe-pin pin-dubai" data-destination="dubai" aria-label="Dubai"></button>
+            <button class="globe-pin pin-switzerland" data-destination="switzerland" aria-label="Switzerland"></button>
+            <button class="globe-pin pin-rome" data-destination="rome" aria-label="Rome"></button>
+          </div>
+          <div class="globe-controls"><button id="globeRotate" aria-label="Rotate globe">↻</button><span>DRAG TO EXPLORE</span><button id="globeReset" aria-label="Reset globe">◎</button></div>
+        </div>
+        <div class="globe-side"><span class="tiny-label">FEATURED ROUTE</span><div class="route-line"><i></i><span></span><i></i></div><b>Paris <span>→</span> Rome</b><small>A journey through timeless Europe</small><a href="#destinations" class="under-link light-text">Explore places ↗</a></div>
+      </div>
+    </section>
+
+    <section class="planner section-pad" id="planner">
+      <div class="planner-intro reveal"><div class="eyebrow"><span></span> MAKE IT YOURS</div><h2>Your next chapter<br>starts <em>with a plan.</em></h2><p>A few details are all it takes to sketch out a journey that feels like you.</p><div class="planner-note">✳ &nbsp;A flexible starting point, not a booking.</div></div>
+      <form class="planner-card reveal" id="tripForm">
+        <div class="form-top"><span>YOUR PERSONAL TRIP SKETCH</span><span>01 — 04</span></div>
+        <div class="form-field"><label for="tripDestination">Where would you like to go?</label><select id="tripDestination" required><option value="">Choose a destination</option><option>Paris</option><option>Istanbul</option><option>Maldives</option><option>Dubai</option><option>Switzerland</option><option>Rome</option></select></div>
+        <div class="form-two">
+          <div class="form-field"><label for="tripDays">How many days?</label><input id="tripDays" type="number" min="1" max="60" value="5" required></div>
+          <div class="form-field"><label for="tripPeople">Travelers</label><input id="tripPeople" type="number" min="1" max="20" value="2" required></div>
+        </div>
+        <div class="form-field"><label>What kind of journey?</label><div class="style-options"><label><input type="radio" name="tripStyle" value="Culture" checked><span>Culture</span></label><label><input type="radio" name="tripStyle" value="Adventure"><span>Adventure</span></label><label><input type="radio" name="tripStyle" value="Relaxation"><span>Relax</span></label><label><input type="radio" name="tripStyle" value="Luxury"><span>Luxury</span></label></div></div>
+        <div class="form-field"><label for="tripBudget">Estimated budget (USD)</label><input id="tripBudget" type="number" min="100" step="50" placeholder="e.g. 1500" required></div>
+        <button class="button button-dark full-button" type="submit">Create my trip sketch <span>↗</span></button>
+        <p class="form-disclaimer">Planning estimates are illustrative and not live travel prices.</p>
+      </form>
+      <div class="trip-result" id="tripResult" hidden aria-live="polite"></div>
+    </section>
+
+    <section class="digital-travel section-pad" id="digital-travel">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span></span> THE SMARTER SIDE OF TRAVEL</div><h2>Travel well.<br><em>Travel aware.</em></h2></div>
+        <p>Useful digital tools and simple safety habits for planning a smoother journey — inspired by the internet, security, and web-platform concepts in our course material.</p>
+      </div>
+      <div class="digital-intro reveal">
+        <div><span class="digital-kicker">YOUR DIGITAL TRAVEL KIT</span><h3>One journey.<br><em>Better prepared.</em></h3><p>Modern travel depends on connected services: maps, booking platforms, messages, cloud storage, and online payments. Use them thoughtfully, and keep control of your information.</p></div>
+        <div class="digital-pillars"><article><b>01</b><strong>Connectivity</strong><span>Know how websites and networks help your trip.</span></article><article><b>02</b><strong>Security</strong><span>Protect your accounts, identity, and devices.</span></article><article><b>03</b><strong>Organization</strong><span>Keep your plans and essentials in one place.</span></article></div>
+      </div>
+      <div class="smart-grid">
+        <article class="smart-card connection-card reveal">
+          <div class="smart-card-top"><span>01 / CONNECTIVITY BASICS</span><i>⌁</i></div><h3>What happens<br>when you open a travel site?</h3><p>Your browser uses a chain of internet services to find and display a page. Here is a simplified look at the journey.</p>
+          <div class="connection-flow"><div><b>01</b><strong>URL</strong><small>You enter a website address.</small></div><span>→</span><div><b>02</b><strong>DNS</strong><small>Finds the server address.</small></div><span>→</span><div><b>03</b><strong>HTTPS</strong><small>Protects the connection.</small></div><span>→</span><div><b>04</b><strong>Website</strong><small>The page appears.</small></div></div>
+          <div class="protocol-note"><b>Quick note</b><span>HTTP/HTTPS, DNS, IP, and TCP/IP are internet concepts. HTTPS helps protect data in transit, but it does not automatically prove that a website or offer is trustworthy.</span></div>
+        </article>
+        <article class="smart-card security-card reveal">
+          <div class="smart-card-top"><span>02 / TRAVEL CYBER SAFETY</span><i>✳</i></div><h3>Your safety<br>travels with you.</h3><p>Use this checklist before using booking, payment, or public Wi-Fi services.</p>
+          <div class="safety-list" id="safetyChecklist">
+            <label><input type="checkbox"><span><b>Check the website address</b><small>Look for the correct domain and HTTPS before entering details.</small></span></label>
+            <label><input type="checkbox"><span><b>Use strong, unique passwords</b><small>Never reuse your main email password on travel services.</small></span></label>
+            <label><input type="checkbox"><span><b>Enable two-step verification</b><small>Add another layer of protection to important accounts.</small></span></label>
+            <label><input type="checkbox"><span><b>Avoid suspicious links and attachments</b><small>Be careful with urgent messages, prize claims, and fake booking notices.</small></span></label>
+            <label><input type="checkbox"><span><b>Keep backups of essential documents</b><small>Store copies securely and keep access to an offline copy.</small></span></label>
+            <label><input type="checkbox"><span><b>Be careful on public Wi-Fi</b><small>Avoid sensitive transactions on unknown networks.</small></span></label>
+          </div>
+          <div class="check-progress"><span id="safetyProgressText">0 of 6 completed</span><div><i id="safetyProgressBar"></i></div></div>
+        </article>
+        <article class="smart-card tasks-card reveal">
+          <div class="smart-card-top"><span>03 / BEFORE YOU GO</span><i>✓</i></div><h3>Your travel<br>preparation list.</h3><p>Add, complete, and remove tasks. Your list stays saved in this browser.</p>
+          <form id="travelTaskForm" class="travel-task-form"><input id="travelTaskInput" maxlength="90" placeholder="Add a task (e.g. check passport)" aria-label="New travel task"><button type="submit" aria-label="Add task">+</button></form>
+          <ul class="travel-task-list" id="travelTaskList"></ul><div class="task-footer"><span id="travelTaskCount">0 tasks</span><button id="clearTravelTasks" type="button">Clear completed</button></div>
+        </article>
+        <article class="smart-card budget-card reveal">
+          <div class="smart-card-top"><span>04 / SIMPLE BUDGET TOOL</span><i>◎</i></div><h3>Estimate your<br>daily travel budget.</h3><p>Divide your estimated trip budget across your stay and travelers. This is a planning calculation, not a live price quote.</p>
+          <div class="budget-inputs"><label>Total budget (USD)<input type="number" id="smartBudget" min="1" value="1500"></label><label>Trip days<input type="number" id="smartDays" min="1" value="5"></label><label>Travelers<input type="number" id="smartPeople" min="1" value="2"></label></div>
+          <div class="budget-result"><span>ESTIMATED PER PERSON / DAY</span><strong id="dailyBudgetResult">$150.00</strong><small id="budgetBreakdown">$1,500 ÷ 5 days ÷ 2 travelers</small></div>
+        </article>
+      </div>
+      <div class="digital-source"><span>COURSE CONNECTION</span><p>These features adapt concepts covered in <em>Internet Applications and Electronic Platforms</em>: internet protocols and services, safe internet practices, electronic-platform characteristics, and practical HTML/CSS/JavaScript interaction. They are presented here as travel tools, not as a separate learning platform.</p><small>Reference: Dr. Maha Fouad Zaghloul, Internet Applications and Electronic Platforms, Level Two, 2026 — Chapters 2–6.</small></div>
+    </section>
+
+    <section class="ai-section section-pad">
+      <div class="ai-card reveal">
+        <div class="ai-orb"><span>✳</span><i></i><i></i><i></i></div>
+        <div class="ai-copy"><div class="eyebrow light"><span></span> A LITTLE HELP ALONG THE WAY</div><h2>Meet your travel<br><em>companion.</em></h2><p>Not sure where to begin? Tell our guide what you love, and get an idea for your next escape.</p><button class="button button-light" id="openAssistant">Ask Travel Guide <span>↗</span></button><small>DEMO GUIDE · SUGGESTIONS FROM LOCAL CONTENT</small></div>
+      </div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span></span> POSTCARDS FROM EVERYWHERE</div><h2>A glimpse of<br><em>somewhere else.</em></h2></div><p>A collection of colors, corners, and moments that remind us how beautiful this world can be.</p></div>
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item gallery-tall" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1800"><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Mountain valley at sunrise"><span>01 / OPEN HORIZONS</span></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1800"><img loading="lazy" src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Colorful Italian coastal village"><span>02 / COASTAL COLORS</span></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1800"><img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Alpine lake and mountains"><span>03 / QUIET MOMENTS</span></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1800"><img loading="lazy" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Night sky over mountains"><span>04 / AFTER DARK</span></button>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="about-photo reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1100" alt="Peaceful mountain lake surrounded by nature"><span>THE BEAUTY IS IN THE JOURNEY.</span></div>
+      <div class="about-copy reveal"><div class="eyebrow"><span></span> WHY WE EXPLORE</div><h2>The world is bigger<br>than <em>our routine.</em></h2><p>Travel Around The World is a student-built travel discovery concept made for curious minds. It brings inspiration, destination stories, and simple planning tools together in one place.</p><p>We believe every journey — near or far — can open a door to a new perspective.</p><a class="under-link" href="#contact">Say hello <span>↗</span></a></div>
+    </section>
+
+    <section class="magazine section-pad">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span></span> NOTES FOR THE CURIOUS</div><h2>Little guides.<br><em>Big inspiration.</em></h2></div><p>Thoughtful ideas to help you travel with more curiosity and a little more confidence.</p></div>
+      <div class="article-grid">
+        <article class="article-card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800" alt="Paris rooftops"><span>THE CITY EDIT · 5 MIN READ</span><h3>How to experience a city beyond its landmarks</h3><p>Slow down, take the side street, and let the neighborhood lead.</p></article>
+        <article class="article-card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Tropical beach"><span>THE SLOW TRAVEL EDIT · 4 MIN READ</span><h3>Why the best holiday might be doing less</h3><p>Make room for quiet mornings and unplanned afternoons.</p></article>
+        <article class="article-card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Mountain landscape"><span>THE OUTDOOR EDIT · 6 MIN READ</span><h3>A beginner's guide to finding your wild</h3><p>Small adventures can make the biggest memories.</p></article>
+      </div>
+    </section>
+
+    <section class="voices section-pad" id="voices">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span></span> NOTES FROM THE ROAD</div><h2>Travel is better<br><em>when shared.</em></h2></div>
+        <p>A few words inspired by the moments that make a journey unforgettable.</p>
+      </div>
+      <div class="voices-layout reveal">
+        <div class="voice-number"><span id="voiceNumber">01</span><i>/ 03</i></div>
+        <div class="voice-content"><div class="quote-mark">“</div>
+          <blockquote id="voiceQuote">The best journeys don't just take you to new places. They make you see familiar things differently.</blockquote>
+          <div class="voice-author"><span class="author-avatar" id="voiceAvatar">A</span><div><b id="voiceName">Amelia R.</b><small id="voiceMeta">A note from the road · Paris</small></div></div>
+        </div>
+        <div class="voice-controls"><button id="voicePrev" aria-label="Previous quote">←</button><button id="voiceNext" aria-label="Next quote">→</button></div>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-heading"><div class="eyebrow"><span></span> GOOD TO KNOW</div><h3>A few helpful<br><em>answers.</em></h3></div>
+        <div class="faq-list">
+          <article class="faq-item open"><button class="faq-question" aria-expanded="true"><span>Can I book flights or hotels through this website?</span><i>−</i></button><div class="faq-answer"><p>Not at the moment. This is a travel discovery and planning concept. It does not process bookings, payments, or live availability.</p></div></article>
+          <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Are the trip budgets live prices?</span><i>+</i></button><div class="faq-answer"><p>No. Budget figures are illustrative planning examples only. Always check current prices with travel providers before making decisions.</p></div></article>
+          <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Will my saved destinations stay available?</span><i>+</i></button><div class="faq-answer"><p>Your favorites and saved trip sketches are stored in this browser using LocalStorage. They may not appear on another device or browser.</p></div></article>
+          <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Does the Travel Guide use a real AI service?</span><i>+</i></button><div class="faq-answer"><p>The current guide is a local keyword-based demo. It does not connect to an external AI model or send your messages to a server.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-heading reveal"><div class="eyebrow light"><span></span> EVERY GREAT JOURNEY STARTS SOMEWHERE</div><h2>Have a world<br>of questions?</h2><p>Send us a note. We'd love to hear what inspires your next adventure.</p><a href="mailto:hello@travelaround.example" class="contact-email">hello@travelaround.example ↗</a></div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-two"><div class="form-field"><label for="contactName">Your name</label><input id="contactName" required placeholder="Name"></div><div class="form-field"><label for="contactEmail">Email address</label><input id="contactEmail" type="email" required placeholder="you@example.com"></div></div>
+        <div class="form-field"><label for="contactSubject">Subject</label><input id="contactSubject" required placeholder="What's on your mind?"></div>
+        <div class="form-field"><label for="contactMessage">Your message</label><textarea id="contactMessage" rows="3" required placeholder="Tell us a little..."></textarea></div>
+        <button class="button button-light" type="submit">Send your note <span>↗</span></button>
+        <p class="form-disclaimer">Demo form — your message is not sent to a server.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">T<span>W</span></span><span class="brand-name">TRAVEL AROUND<br><b>THE WORLD</b></span></a>
+    <p>Stay curious. Go somewhere.</p>
+    <div class="footer-links"><a href="#destinations">Destinations</a><a href="#planner">Trip Planner</a><a href="#digital-travel">Travel Smart</a><a href="#gallery">Gallery</a><a href="#voices">FAQs</a><a href="#contact">Contact</a></div>
+    <small>© <span id="year"></span> TRAVEL AROUND THE WORLD. A STUDENT PROJECT.</small>
+  </footer>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <button class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open travel guide"><span>✳</span><i>Travel guide</i></button>
+
+  <div class="modal" id="destinationModal" aria-hidden="true"><div class="modal-backdrop" data-close="destinationModal"></div><div class="modal-panel destination-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close="destinationModal" aria-label="Close">×</button><div id="destinationModalContent"></div></div></div>
+  <div class="modal" id="lightbox" aria-hidden="true"><div class="modal-backdrop" data-close="lightbox"></div><div class="lightbox-panel"><button class="modal-close" data-close="lightbox" aria-label="Close">×</button><button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button><img id="lightboxImage" alt="Gallery image"><button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button></div></div>
+  <div class="assistant-panel" id="assistantPanel" aria-hidden="true"><div class="assistant-head"><div><span class="assistant-avatar">✳</span><b>Travel Guide</b><small>YOUR LOCAL INSPIRATION COMPANION</small></div><button id="closeAssistant" aria-label="Close assistant">×</button></div><div class="assistant-messages" id="assistantMessages"><div class="assistant-message">Hello, explorer! Tell me what kind of trip you're dreaming about — beaches, culture, nature, or city life?</div><div class="quick-prompts"><button>I'm dreaming of a beach</button><button>I love culture & history</button><button>Suggest an adventure</button></div></div><form id="assistantForm" class="assistant-input"><input id="assistantInput" placeholder="Ask for travel inspiration..." autocomplete="off"><button aria-label="Send message">↑</button></form><p class="assistant-disclaimer">Local demo assistant · Not an online AI service</p></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="js/destinations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/globe.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/assistant.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/digital-travel.js"></script>
+</body>
+</html>
